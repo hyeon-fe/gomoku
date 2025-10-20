@@ -8,8 +8,11 @@
     "start": "next start"
   },
   "dependencies": {
+    "ably": "^2.13.0",
+    "next": "15.5.4",
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "next": "15.5.4"
+    "sweetalert2": "^11.23.0",
+    "uuid": "^13.0.0"
   }
 }
